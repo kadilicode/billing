@@ -1,0 +1,14 @@
+{
+    "name": "kadili/hotspot",
+    "description": "Kadili Hotspot - Automated Network Management & Billing SaaS",
+    "type": "project",
+    "require": {
+        "php": ">=7.2",
+        "evilfreelancer/routeros-api-php": "^1.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "KadiliHotspot\\": "src/"
+        }
+    }
+}
