@@ -250,7 +250,7 @@ INSERT INTO `settings` (`setting_key`, `setting_value`) VALUES
 ('withdrawal_fee_percent', '10'),
 -- System
 ('site_name', 'Kadili Hotspot'),
-('site_url', 'https://kadilihotspot.ct.ws'),
+('site_url', 'http://199.192.21.242'),
 ('admin_email', 'kadiliy17@gmail.com'),
 ('admin_phone', '0618240534'),
 ('maintenance_mode', '0');

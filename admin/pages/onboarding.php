@@ -265,7 +265,7 @@ require_once '../includes/header.php';
             <div class="code-block" id="scriptBlock">
 <?= htmlspecialchars(MikroTikService::generateConnectionScript(
     $router,
-    parse_url(APP_URL, PHP_URL_HOST) ?? 'kadilihotspot.ct.ws',
+    parse_url(APP_URL, PHP_URL_HOST) ?? '199.192.21.242',
     'kadili_' . $userId,
     substr(md5($userId . SECRET_KEY), 0, 12)
 )) ?>

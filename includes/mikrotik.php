@@ -197,7 +197,7 @@ class MikroTikService {
 
             // 11. Walled Garden (allow free access to captive portal)
             $steps[] = 'Configuring walled garden';
-            $siteHost = parse_url(APP_URL, PHP_URL_HOST) ?? 'kadilihotspot.ct.ws';
+            $siteHost = parse_url(APP_URL, PHP_URL_HOST) ?? '199.192.21.242';
             $this->safeAdd('/ip/hotspot/walled-garden/add', ['server' => 'kadili-hotspot', 'dst-host' => $siteHost]);
             $this->safeAdd('/ip/hotspot/walled-garden/add', ['server' => 'kadili-hotspot', 'dst-host' => $dnsName]);
             $this->safeAdd('/ip/hotspot/walled-garden/ip/add', ['server' => 'kadili-hotspot', 'action' => 'accept', 'dst-address' => '8.8.8.8']);

@@ -5,7 +5,7 @@
 
 define('APP_NAME', 'Kadili Hotspot');
 define('APP_VERSION', '2.0.0');
-define('APP_URL', 'https://kadilihotspot.ct.ws'); // Change to your domain
+define('APP_URL', 'http://199.192.21.242'); // Change to your domain
 
 // ============================================================
 // Database Configuration
